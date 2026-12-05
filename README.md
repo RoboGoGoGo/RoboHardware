@@ -1,5 +1,7 @@
 # Awesome Open Robot Hardware
 
+**Website directory:** [Browse on RoboGoGoGo](https://robogogogo.com/resource/robohardware/).
+
 A curated guide to public robot designs, build documentation, actuators, electronics and demonstration devices. Each entry says which artifacts are available and which parts remain external.
 
 **16 curated projects and resources.** Last source review: **2 December 2026**.
