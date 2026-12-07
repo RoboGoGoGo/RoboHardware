@@ -4,7 +4,7 @@
 
 A curated guide to public robot designs, build documentation, actuators, electronics and demonstration devices. Each entry says which artifacts are available and which parts remain external.
 
-**16 curated projects and resources.** Last source review: **2 December 2026**.
+**17 curated projects and resources.** Baseline source review: **2 December 2026**; MABEL design and build artifacts checked **7 December 2026**.
 
 Look for CAD or printable parts, a BOM, assembly instructions, wiring, firmware and calibration. Public SDKs or product manuals do not establish that manufacturing designs are open. Some entries document integrations built from purchased robot components.
 
@@ -45,6 +45,7 @@ Look for CAD or printable parts, a BOM, assembly instructions, wiring, firmware 
 
 | Project | What it provides | Available artifacts and terms |
 |---|---|---|
+| [MABEL](https://github.com/robotmabel/open_mabel) | Mobile bimanual robot with released mechanical assembly, build guide, BOM and electronics designs. | **STEP assembly** · **Build guide** · [CAD and BOM](https://github.com/robotmabel/open_mabel/tree/main/hardware) · [electronics](https://github.com/robotmabel/open_mabel/tree/main/electrical). [CERN-OHL-S-2.0 hardware](https://github.com/robotmabel/open_mabel/blob/main/LICENSE-HARDWARE.txt), [Apache-2.0 software](https://github.com/robotmabel/open_mabel/blob/main/LICENSE), CC BY 4.0 documentation/media; upstream parts retain their own notices. |
 | [OpenBot](https://github.com/ob-f/OpenBot) | Smartphone-based wheeled robot designs with a linked build and software ecosystem. | **Build guide** · [robot body](https://github.com/ob-f/OpenBot/blob/master/body/README.md) · [firmware](https://github.com/ob-f/OpenBot/blob/master/firmware/README.md). [MIT repository license](https://github.com/ob-f/OpenBot/blob/master/LICENSE); smartphone/electronics are external components. |
 | [Linorobot2 hardware](https://github.com/linorobot/linorobot2_hardware) | Microcontroller firmware, wiring/pin configuration and calibration for mobile bases. | **Firmware** · [wiring and calibration](https://github.com/linorobot/linorobot2_hardware). [Apache-2.0 code](https://github.com/linorobot/linorobot2_hardware/blob/master/LICENSE); electronics integration, not a complete chassis CAD release. |
 
