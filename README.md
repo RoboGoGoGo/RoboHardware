@@ -10,6 +10,8 @@ Look for CAD or printable parts, a BOM, assembly instructions, wiring, firmware 
 
 **Availability:** **Editable CAD**, **Print files**, **Build guide** and **Firmware** describe distinct artifacts. **CAD on request** is not a public CAD download. **Noncommercial designs** are separated below; software and design licenses can differ.
 
+**Evaluation tip.** For a repeatable hardware trial, record the arm and gripper revisions, payload, camera calibration, firmware and controller settings. Check which of these changed before attributing a missed grasp to a policy update.
+
 ## Contents
 
 - [Arms and bimanual platforms](#arms-and-bimanual-platforms)
